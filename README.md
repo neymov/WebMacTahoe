@@ -1,6 +1,6 @@
-# Liquid OS
+# WebMacosTahoe
 
-Liquid OS is an interactive desktop inspired by macOS Tahoe. It runs in your browser and includes Finder, a Dock, widgets, a terminal with `fastfetch`, a music player, and customizable themes.
+webtahoe is an interactive desktop inspired by macOS Tahoe. It runs in your browser and includes Finder, a Dock, widgets, a terminal with `fastfetch`, a music player, and customizable themes.
 
 ![Liquid OS desktop](./screenshot.png)
 
